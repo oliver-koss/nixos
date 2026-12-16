@@ -4,6 +4,9 @@
   };
   systemd.services.jellyfin.serviceConfig.SupplementaryGroups = [ "sabnzbd" ];
 
+  systemd.services.radarr.serviceConfig.SupplementaryGroups = [ "sabnzbd" ];
+  systemd.services.sonarr.serviceConfig.SupplementaryGroups = [ "sabnzbd" ];
+
   services.radarr.enable = true;
   services.sonarr.enable = true;
   services.bazarr.enable = true;
