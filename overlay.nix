@@ -8,4 +8,5 @@ final: prev: {
   aegis-cli = prev.callPackage ./aegis-cli {};
   reactionary = prev.callPackage ./apps/reactionary {};
   r0c = prev.callPackage ./apps/r0c {};
+  zitadel = prev.zitadel.overrideAttrs(a: { meta = a.meta // { mainProgram = "zitadel"; }; });
 }
