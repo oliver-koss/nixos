@@ -19,6 +19,8 @@
     ./netbox.nix
     ./zitadel.nix
     ./oauth2-proxy.nix
+    ./freenet-node.nix
+    ./freeseekd.nix
   ];
 
   services.zitadel.enable = true;
