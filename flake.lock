@@ -9,11 +9,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1787950712,
-        "narHash": "sha256-3GZP6+ibjD2R36RCsbB6c8YV+Y1cRHlz2TGLLDmN69s=",
+        "lastModified": 1798392010,
+        "narHash": "sha256-TurWuMgHLvZQEAQOT8fzwCZM3AGa/Lts8wr74J/UI9g=",
         "owner": "mkg20001",
         "repo": "acme-distributor",
-        "rev": "b965370629f605cbece094aa5d5dfa14928d935e",
+        "rev": "79a2fe4b3bad19e0d6d71de04c27a7d27cc54a88",
         "type": "github"
       },
       "original": {
@@ -33,11 +33,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1773239493,
-        "narHash": "sha256-Cgzpla1gbAfEC9IjXqWd4Dh2KMoUsGZyDsLsecmSf48=",
+        "lastModified": 1798389038,
+        "narHash": "sha256-tL2BbbS0cHeRdKa4lyrcqU93B151A6Ky/YTDE8VI6vg=",
         "owner": "mkg20001",
         "repo": "acme-distributor",
-        "rev": "7efef379950ff858013b17a54fc8a2578963d011",
+        "rev": "463de41cfa9621e37cf4192bb1e5fea76d90ee04",
         "type": "github"
       },
       "original": {
@@ -194,11 +194,11 @@
     },
     "nix-node-package_3": {
       "locked": {
-        "lastModified": 1645439390,
-        "narHash": "sha256-mYkNbWBzQkv7O0mVZ4llqo9ZNeeo/IWPJk5WMa34SgQ=",
+        "lastModified": 1706303050,
+        "narHash": "sha256-LCELgjzunxEsZQNRYJmVJ6FRVVurEsffed9aB8kPheE=",
         "owner": "mkg20001",
         "repo": "nix-node-package",
-        "rev": "03285e212016db5f28530563b58cfcc5706ff73f",
+        "rev": "90f6ad8de81e3b75c2b0e6e3f9711bb094a5072b",
         "type": "github"
       },
       "original": {
@@ -297,11 +297,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1772679930,
-        "narHash": "sha256-FxYmdacqrdDVeE9QqZKTIpNLjv2B8GSKssgwlZuTR98=",
+        "lastModified": 1774062094,
+        "narHash": "sha256-ba3c+hS7KzEiwtZRGHagIAYdcmdY3rCSWVCyn64rx7s=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "9b741db17141331fdb26270a1b66b81be8be9edd",
+        "rev": "c807e83cc2e32adc35f51138b3bdef722c0812ab",
         "type": "github"
       },
       "original": {
@@ -352,11 +352,11 @@
         "xzar-client": "xzar-client"
       },
       "locked": {
-        "lastModified": 1790974239,
-        "narHash": "sha256-5G6FMa+yvvhUbsj/g17WH5JCxFC3yD3s2DFQFKpKDyg=",
+        "lastModified": 1798389114,
+        "narHash": "sha256-iNbwrhr0ZX1E4lbBV8SANqiqIXlWfSsXupxjxwo+2kk=",
         "ref": "refs/heads/master",
-        "rev": "03d6d9ac3f922b531099db42dce3c9fae28164e0",
-        "revCount": 240,
+        "rev": "1ff771cad4b623ac880e7cdb5e3c592201375841",
+        "revCount": 243,
         "type": "git",
         "url": "https://git.xeredo.it/xeredo/xnix.git"
       },
@@ -396,11 +396,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1679591128,
-        "narHash": "sha256-RVyQM9yTWin06ZG83ha6hET3AypHn9xbLzzlfP/6FB4=",
+        "lastModified": 1745856276,
+        "narHash": "sha256-Xlf0VySXAxfnO7HhdNBAh3J1fuOP6nga6zE70XCiE9M=",
         "ref": "refs/heads/master",
-        "rev": "ad4fc7382d89cc73221b8fd0859be5875e9dd782",
-        "revCount": 37,
+        "rev": "c2eb6d0b3b11efaa2233af1985bc68c955fd7752",
+        "revCount": 38,
         "type": "git",
         "url": "https://git.xeredo.it/xeredo/xzar/xzar-client"
       },
