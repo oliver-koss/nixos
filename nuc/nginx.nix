@@ -85,6 +85,8 @@ in
     "irc.oliver-koss.at" = h {
       locations."/" = {
         root = "/nix/store/v99rzys4sw68k8nrlp3q9jzgjrl5dbxv-gamja-1.0.0-beta.11";
+        # static files: drop the proxy headers oauth2-proxy adds here
+        extraConfig = mkForce "";
       };
       locations."/socket" = {
         proxyPass = "http://localhost:5011";

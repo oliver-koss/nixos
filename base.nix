@@ -88,6 +88,6 @@ with lib;
     eval "$(fzf --bash)"
   '';
 
-  services.netdata.enable = true;
+  services.netdata.enable = false;
   services.netdata.package = pkgs.netdataCloud;
 }
