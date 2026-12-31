@@ -11,7 +11,7 @@
   services.forgejo = {
     enable = true;
 #    lfs.enable = true;
-    dump.enable = true;
+#    dump.enable = true;
 
     package = pkgs.forgejo;
 
